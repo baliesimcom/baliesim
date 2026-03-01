@@ -1,0 +1,23 @@
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  // Explicitly define environment variables to load
+  env: {
+    MIDTRANS_ENVIRONMENT: process.env.MIDTRANS_ENVIRONMENT,
+    MIDTRANS_SERVER_KEY: process.env.MIDTRANS_SERVER_KEY,
+    MIDTRANS_CLIENT_KEY: process.env.MIDTRANS_CLIENT_KEY,
+    NEXT_PUBLIC_MIDTRANS_ENVIRONMENT: process.env.NEXT_PUBLIC_MIDTRANS_ENVIRONMENT,
+    NEXT_PUBLIC_MIDTRANS_CLIENT_KEY: process.env.NEXT_PUBLIC_MIDTRANS_CLIENT_KEY,
+    NEXT_PUBLIC_MIDTRANS_REDIRECT_URL: process.env.NEXT_PUBLIC_MIDTRANS_REDIRECT_URL,
+    NEXT_PUBLIC_MIDTRANS_REDIRECT_FAILURE: process.env.NEXT_PUBLIC_MIDTRANS_REDIRECT_FAILURE,
+    GOOGLE_SHEET_ID: process.env.GOOGLE_SHEET_ID,
+    GOOGLE_SERVICE_ACCOUNT_JSON: process.env.GOOGLE_SERVICE_ACCOUNT_JSON,
+    GOOGLE_DRIVE_FOLDER_ID: process.env.GOOGLE_DRIVE_FOLDER_ID,
+    GOOGLE_PRIVATE_KEY: process.env.GOOGLE_PRIVATE_KEY,
+    EMAIL_USER: process.env.EMAIL_USER,
+    EMAIL_APP_PASSWORD: process.env.EMAIL_APP_PASSWORD,
+  },
+  output: 'standalone',
+};
+
+export default nextConfig;

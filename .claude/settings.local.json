@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:3000/order | grep -o \"Select your nationality\")",
+      "Bash(curl -s http://localhost:3000/order | grep -o \"app_order_page_tsx\")",
+      "Bash(curl -s http://localhost:3000/order | grep -E \"\\(eSIM|Physical SIM\\)\" | head -3)",
+      "Bash(curl -s http://localhost:3000/order 2>&1 | grep -i \"500\\\\|error\\\\|fail\" | head -5)",
+      "Bash(sleep 8 && curl -s http://localhost:3000/ 2>&1 | head -5)",
+      "Bash(sleep 10 && curl -s http://localhost:3000/ 2>&1 | head -5)",
+      "Bash(curl -s http://localhost:3000/ 2>&1 | grep -o 'Flash Sale\\\\|20%\\\\|SUMMER20\\\\|banner' | head -3)",
+      "Bash(curl -s http://localhost:3000/ 2>&1 --max-time 5 2>/dev/null | head -20)",
+      "Bash(sleep 15 && curl -s http://localhost:3000/ --max-time 10 2>&1 | head -10)",
+      "Bash(npx eslint . 2>&1)"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+# BalieSIM Frontend - Task Checklist
+
+## Phase 1: Planning
+- [x] Create implementation plan with ASCII wireframes & Mermaid flow charts
+- [x] Get user approval on plan
+
+## Phase 2: Project Setup
+- [x] Initialize Next.js + Tailwind CSS project
+- [x] Configure Tailwind with BalieSIM orange brand colors
+- [x] Set up project structure (components, layouts, pages)
+- [x] Add Google Fonts (Inter)
+
+## Phase 3: Core Layout & Components
+- [x] Create root layout with metadata & SEO
+- [x] Build Navbar component (responsive, mobile hamburger)
+- [x] Build Footer component
+- [x] Build Hero section for landing page
+
+## Phase 4: Product Selection Page
+- [x] Create product data (8 eSIM/SIM packages)
+- [x] Build ProductCard component
+- [x] Build ProductGrid with filter tabs (All / eSIM / Physical SIM)
+- [x] Add micro-animations & hover effects
+
+## Phase 5: Additional Sections
+- [x] How It Works section (3-step flow)
+- [x] Why Choose Us / Trust section
+- [x] FAQ Accordion section
+- [x] CTA / Newsletter section
+
+## Phase 6: Verification
+- [x] Run dev server and verify in browser
+- [x] Check mobile responsiveness
+- [x] Verify all 8 product cards render correctly
+- [x] Check animations and interactions
+
+## Phase 7: Customer Order Form
+- [x] Create OrderForm component with selected package display
+- [x] Add form fields (name, email, nationality, WhatsApp, arrival date, flight number)
+- [x] Add change package functionality
+- [x] Wire form into page with product selection flow
+- [x] Verify form in browser
+
+## Phase 8: Post-Payment KYC Verification
+- [x] Create KYCForm component (passport photo upload + IMEI input)
+- [x] Add explanation sections (government regulation & faster activation)
+- [x] Wire KYC form into OrderForm success flow
+- [x] Add IMEI helper (how to find your IMEI)
+- [x] Verify KYC form in browser
+
+## Phase 9: Customer Reviews
+- [x] Create ReviewForm component (name, nationality, star rating, review text)
+- [x] Create ReviewsDisplay component (only 4★ and 5★ shown)
+- [x] Add sample reviews + wire into landing page
+- [x] Verify in browser
+
+## Phase 10: Additional Pages
+- [x] Create About Us page
+- [x] Create Terms & Conditions page
+- [x] Create Privacy Policy page
+- [x] Create Contact page
+- [x] Update Footer with links to all pages
+- [x] Verify all pages in browser
+
+## Phase 11: Countdown Discount System
+- [x] Create promo config (active flag, discount %, code, end date)
+- [x] Build CountdownBanner component (live timer, dismissible)
+- [x] Integrate discount into OrderForm at payment time
+- [x] Verify in browser
+
+## Phase 12: Midtrans Payment Gateway
+- [x] Create .env.local with Midtrans keys
+- [x] Create API route for Snap token generation
+- [x] Create TypeScript declarations for Snap.js
+- [x] Modify OrderForm to use Midtrans Snap popup
+- [x] Verify in browser
